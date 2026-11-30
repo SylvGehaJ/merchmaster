@@ -1,0 +1,945 @@
+/* ==========================================================================
+   АС «МерчМастер» — тема интерфейса (QSS)
+   Палитра и типографика сняты с макетов. Углы острые: это часть стиля.
+   ========================================================================== */
+
+QWidget {
+    font-family: "$FONT";
+    font-size: 14px;
+    color: $INK;
+}
+
+QMainWindow,
+QWidget#Root,
+QWidget#ContentArea {
+    background: $BG;
+}
+
+QDialog {
+    background: $BG;
+}
+
+/* --------------------------------------------------------------------------
+   Боковая навигация
+   -------------------------------------------------------------------------- */
+QWidget#Sidebar {
+    background: $PURPLE;
+}
+
+QFrame#LogoSquare {
+    background: $LIGHT;
+    border: none;
+}
+
+QLabel#LogoTitle {
+    color: $LIGHT;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+QLabel#NavCaption {
+    color: #CDBED2;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+QPushButton#NavButton {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: none;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 0 12px;
+    min-height: 44px;
+}
+
+QPushButton#NavButton:hover {
+    background: $LIGHT_HOVER;
+}
+
+QPushButton#NavButton:checked {
+    background: $BG;
+    color: $INK;
+    font-weight: 600;
+}
+
+QPushButton#NavButton:focus {
+    outline: none;
+}
+
+QFrame#SidebarDivider {
+    background: #74577F;
+    max-height: 1px;
+    border: none;
+}
+
+QLabel#ProfileName {
+    color: $LIGHT;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QLabel#ProfileRole {
+    color: #D1C3D5;
+    font-size: 12px;
+}
+
+QLabel#VersionLabel {
+    color: #9C86A3;
+    font-size: 11px;
+}
+
+/* --------------------------------------------------------------------------
+   Базовые кнопки
+   -------------------------------------------------------------------------- */
+QPushButton {
+    background: $PURPLE;
+    color: $LIGHT;
+    border: none;
+    padding: 0 18px;
+    min-height: 42px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background: $PURPLE_HOVER;
+}
+
+QPushButton:pressed {
+    background: $PURPLE_PRESSED;
+}
+
+QPushButton:disabled {
+    background: #8D7A92;
+    color: #CFC5D2;
+}
+
+QPushButton:focus {
+    outline: none;
+}
+
+QPushButton[variant="primary"] {
+    background: $PURPLE;
+    color: $LIGHT;
+}
+
+QPushButton[variant="primary"]:hover {
+    background: $PURPLE_HOVER;
+}
+
+QPushButton[variant="primary"]:pressed {
+    background: $PURPLE_PRESSED;
+}
+
+QPushButton[variant="primary"]:disabled {
+    background: #B7A9BB;
+    color: #E8E1EA;
+}
+
+QPushButton[variant="accent"] {
+    background: $GREEN;
+    color: $WHITE;
+    font-weight: 600;
+}
+
+QPushButton[variant="accent"]:hover {
+    background: $GREEN_BRIGHT;
+    color: $INK;
+}
+
+QPushButton[variant="accent"]:pressed {
+    background: $GREEN_DARK;
+    color: $WHITE;
+}
+
+QPushButton[variant="accent"]:disabled {
+    background: #B9BFA9;
+    color: #E6E6E3;
+}
+
+QPushButton[variant="secondary"] {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: 1px solid $BORDER;
+}
+
+QPushButton[variant="secondary"]:hover {
+    background: $LIGHT_HOVER;
+    border-color: $PURPLE_SOFT;
+}
+
+QPushButton[variant="secondary"]:pressed {
+    background: $BORDER;
+}
+
+QPushButton[variant="secondary"]:disabled {
+    background: #CFCDCF;
+    color: #6F6671;
+    border-color: $BORDER;
+}
+
+QPushButton[variant="ghost"] {
+    background: transparent;
+    color: $PURPLE;
+    border: 1px solid $PURPLE;
+}
+
+QPushButton[variant="ghost"]:hover {
+    background: rgba(87, 63, 97, 0.12);
+}
+
+QPushButton[variant="ghost"]:pressed {
+    background: rgba(87, 63, 97, 0.22);
+}
+
+QPushButton[variant="danger"] {
+    background: $DANGER;
+    color: $WHITE;
+}
+
+QPushButton[variant="danger"]:hover {
+    background: #B85F57;
+}
+
+QPushButton[variant="danger"]:pressed {
+    background: $DANGER_DARK;
+}
+
+QPushButton[variant="danger"]:disabled {
+    background: #C6A6A2;
+    color: #EFE4E2;
+}
+
+QPushButton[variant="icon"] {
+    background: transparent;
+    border: none;
+    padding: 0;
+    min-height: 22px;
+    min-width: 22px;
+}
+
+QPushButton[variant="icon"]:hover {
+    background: rgba(217, 217, 217, 0.14);
+}
+
+QPushButton[variant="icon-dark"] {
+    background: transparent;
+    border: none;
+    padding: 0;
+    min-height: 22px;
+    min-width: 22px;
+}
+
+QPushButton[variant="icon-dark"]:hover {
+    background: rgba(87, 63, 97, 0.14);
+}
+
+QPushButton[variant="square"] {
+    background: $PURPLE;
+    color: $LIGHT;
+    border: none;
+    padding: 0;
+    min-width: 40px;
+    max-width: 40px;
+    min-height: 40px;
+    max-height: 40px;
+}
+
+QPushButton[variant="square"]:hover {
+    background: $PURPLE_HOVER;
+}
+
+QPushButton[variant="square"]:disabled {
+    background: #8D7A92;
+}
+
+QPushButton[variant="circle"] {
+    background: $PURPLE;
+    border: none;
+    border-radius: 18px;
+    padding: 0;
+    min-width: 36px;
+    max-width: 36px;
+    min-height: 36px;
+    max-height: 36px;
+}
+
+QPushButton[variant="circle"]:hover {
+    background: $PURPLE_HOVER;
+}
+
+QPushButton[variant="circle-accent"] {
+    background: $GREEN;
+    border: none;
+    border-radius: 18px;
+    padding: 0;
+    min-width: 36px;
+    max-width: 36px;
+    min-height: 36px;
+    max-height: 36px;
+}
+
+QPushButton[variant="circle-accent"]:hover {
+    background: $GREEN_BRIGHT;
+}
+
+QPushButton[variant="chip"] {
+    background: transparent;
+    color: $PURPLE;
+    border: 1px solid $PURPLE;
+    min-height: 34px;
+    padding: 0 14px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton[variant="chip"]:hover {
+    background: rgba(87, 63, 97, 0.10);
+}
+
+QPushButton[variant="chip"]:checked {
+    background: $PURPLE;
+    color: $LIGHT;
+}
+
+QPushButton[variant="window"] {
+    background: transparent;
+    color: $PURPLE;
+    border: none;
+    min-height: 30px;
+    min-width: 34px;
+    max-width: 34px;
+    padding: 0;
+    font-size: 16px;
+}
+
+QPushButton[variant="window"]:hover {
+    background: rgba(87, 63, 97, 0.14);
+}
+
+QPushButton[variant="window-light"] {
+    background: transparent;
+    color: $LIGHT;
+    border: none;
+    min-height: 30px;
+    min-width: 34px;
+    max-width: 34px;
+    padding: 0;
+    font-size: 16px;
+}
+
+QPushButton[variant="window-light"]:hover {
+    background: rgba(217, 217, 217, 0.16);
+}
+
+QPushButton[variant="link"] {
+    background: transparent;
+    color: $PURPLE;
+    border: none;
+    padding: 0;
+    min-height: 20px;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+QPushButton[variant="link"]:hover {
+    color: $PURPLE_DARK;
+}
+
+/* --------------------------------------------------------------------------
+   Поля ввода
+   -------------------------------------------------------------------------- */
+QLineEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox,
+QDateEdit {
+    background: $PURPLE;
+    color: $LIGHT;
+    border: 1px solid $PURPLE;
+    padding: 0 14px;
+    min-height: 42px;
+    selection-background-color: $GREEN;
+    selection-color: $INK;
+}
+
+QLineEdit:hover,
+QComboBox:hover,
+QSpinBox:hover,
+QDoubleSpinBox:hover,
+QDateEdit:hover {
+    border-color: $PURPLE_SOFT;
+}
+
+QLineEdit:focus,
+QComboBox:focus,
+QSpinBox:focus,
+QDoubleSpinBox:focus,
+QDateEdit:focus {
+    border: 1px solid $GREEN;
+}
+
+QLineEdit:disabled,
+QComboBox:disabled,
+QSpinBox:disabled {
+    background: #705E78;
+    color: #BDAFC1;
+    border-color: #705E78;
+}
+
+QLineEdit[error="true"],
+QComboBox[error="true"],
+QSpinBox[error="true"] {
+    border: 1px solid $DANGER;
+}
+
+QLineEdit[flat="true"] {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: 1px solid $BORDER;
+}
+
+QLineEdit[flat="true"]:focus {
+    border-color: $PURPLE;
+}
+
+QComboBox {
+    padding-right: 40px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    width: 38px;
+    border: none;
+    background: transparent;
+}
+
+QComboBox::down-arrow {
+    image: url("$CHEVRON");
+    width: 12px;
+    height: 8px;
+}
+
+QComboBox QAbstractItemView {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: 1px solid $PURPLE;
+    selection-background-color: $PURPLE;
+    selection-color: $LIGHT;
+    outline: none;
+    padding: 4px;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 32px;
+    padding: 2px 10px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background: $PURPLE;
+    color: $LIGHT;
+}
+
+QComboBox QAbstractItemView::item:hover {
+    background: #C9B9CE;
+    color: $PURPLE;
+}
+
+QListView {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: 1px solid $PURPLE;
+    outline: none;
+    padding: 4px;
+}
+
+QListView::item {
+    min-height: 30px;
+    padding: 4px 10px;
+}
+
+QListView::item:selected {
+    background: $PURPLE;
+    color: $LIGHT;
+}
+
+QListView::item:hover {
+    background: #C9B9CE;
+    color: $PURPLE;
+}
+
+QSpinBox::up-button,
+QSpinBox::down-button,
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button {
+    width: 0;
+    height: 0;
+    border: none;
+}
+
+QDateEdit::drop-down {
+    border: none;
+    width: 30px;
+}
+
+/* --------------------------------------------------------------------------
+   Таблицы
+   -------------------------------------------------------------------------- */
+QTableWidget,
+QTableView {
+    background: $LIGHT;
+    alternate-background-color: $LIGHT;
+    border: none;
+    color: $INK;
+    gridline-color: $PURPLE;
+    selection-background-color: $PURPLE;
+    selection-color: $WHITE;
+}
+
+QTableWidget::item,
+QTableView::item {
+    padding-left: 12px;
+    padding-right: 12px;
+    border: none;
+}
+
+QTableWidget::item:selected,
+QTableView::item:selected {
+    background: #6B4E76;
+    color: $WHITE;
+}
+
+QHeaderView {
+    background: $PURPLE;
+    border: none;
+}
+
+QHeaderView::section {
+    background: $PURPLE;
+    color: $LIGHT;
+    border: none;
+    border-right: 1px solid #6E5279;
+    padding: 0 12px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QTableCornerButton::section {
+    background: $PURPLE;
+    border: none;
+}
+
+/* --------------------------------------------------------------------------
+   Скроллбары
+   -------------------------------------------------------------------------- */
+QScrollBar:vertical {
+    background: #C4C4C2;
+    width: 10px;
+    margin: 0;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background: $PURPLE;
+    min-height: 34px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: $PURPLE_HOVER;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+    background: transparent;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    background: #C4C4C2;
+    height: 10px;
+    margin: 0;
+    border: none;
+}
+
+QScrollBar::handle:horizontal {
+    background: $PURPLE;
+    min-width: 34px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: $PURPLE_HOVER;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0;
+    background: transparent;
+}
+
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+}
+
+/* --------------------------------------------------------------------------
+   Карточки и типографика
+   -------------------------------------------------------------------------- */
+QFrame#Card {
+    background: $LIGHT;
+    border: 1px solid $BORDER;
+}
+
+QFrame#Card QLabel {
+    background: transparent;
+}
+
+QFrame#CardDark {
+    background: $PURPLE;
+    border: none;
+}
+
+QFrame#CardDark QLabel {
+    background: transparent;
+}
+
+QFrame#MetricStrip {
+    background: $LIGHT;
+    border: 1px solid $BORDER;
+}
+
+QFrame#MetricSeparator {
+    background: $BORDER;
+    max-width: 1px;
+    min-width: 1px;
+    border: none;
+}
+
+QFrame#HLine {
+    background: $BORDER;
+    max-height: 1px;
+    min-height: 1px;
+    border: none;
+}
+
+QLabel#H1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: $PURPLE;
+}
+
+QLabel#H2 {
+    font-size: 22px;
+    font-weight: 500;
+    color: $PURPLE;
+}
+
+QLabel#H3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: $INK;
+}
+
+QLabel#Caption {
+    font-size: 12px;
+    color: #5A5A58;
+}
+
+QLabel#Muted {
+    font-size: 13px;
+    color: #5B4A60;
+}
+
+QLabel#FormLabel {
+    font-size: 13px;
+    color: #6F5C75;
+    font-weight: 500;
+}
+
+QLabel#ErrorLabel {
+    color: $DANGER;
+    font-size: 13px;
+}
+
+QLabel#MetricTitle {
+    font-size: 14px;
+    color: #5F5F5D;
+}
+
+QLabel#MetricValue {
+    font-size: 28px;
+    font-weight: 500;
+    color: $INK;
+}
+
+QLabel#MetricValueAccent {
+    font-size: 28px;
+    font-weight: 500;
+    color: $GREEN_DARK;
+}
+
+QLabel#MetricValueDanger {
+    font-size: 28px;
+    font-weight: 500;
+    color: $DANGER;
+}
+
+QLabel#ProfitValue {
+    font-size: 34px;
+    font-weight: 500;
+    color: $PURPLE;
+}
+
+QLabel#ProfitValue[tone="accent"] {
+    color: $GREEN_DARK;
+}
+
+QLabel#ProfitValue[tone="danger"] {
+    color: $DANGER;
+}
+
+QLabel#PageTitle {
+    font-size: 28px;
+    font-weight: 500;
+    color: $PURPLE;
+}
+
+QLabel#PageSubtitle {
+    font-size: 13px;
+    color: #534257;
+}
+
+QLabel#SectionTitle {
+    font-size: 20px;
+    font-weight: 500;
+    color: $PURPLE;
+}
+
+QLabel#CardTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: $INK;
+}
+
+QLabel#Badge {
+    padding: 3px 9px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+QLabel#Badge[tone="success"] {
+    background: #C9D3B4;
+    color: #3F4C22;
+}
+
+QLabel#Badge[tone="muted"] {
+    background: #C6C6C4;
+    color: #4F4F4D;
+}
+
+QLabel#Badge[tone="danger"] {
+    background: #DFC1BE;
+    color: #6B2B26;
+}
+
+QLabel#Badge[tone="purple"] {
+    background: #CBBFD0;
+    color: $PURPLE_DARK;
+}
+
+/* --------------------------------------------------------------------------
+   Меню, подсказки, чекбоксы
+   -------------------------------------------------------------------------- */
+QMenu {
+    background: $LIGHT;
+    color: $PURPLE;
+    border: 1px solid $PURPLE;
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 9px 34px 9px 14px;
+    background: transparent;
+}
+
+QMenu::item:selected {
+    background: $PURPLE;
+    color: $LIGHT;
+}
+
+QMenu::item:disabled {
+    color: #9A8C9E;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: $BORDER;
+    margin: 6px 8px;
+}
+
+QToolTip {
+    background: $INK;
+    color: $LIGHT;
+    border: 1px solid $PURPLE;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+
+QCheckBox {
+    spacing: 10px;
+    color: $PURPLE;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 1px solid $PURPLE;
+    background: $LIGHT;
+}
+
+QCheckBox::indicator:checked {
+    background: $GREEN_BRIGHT;
+    image: url("$CHECK");
+}
+
+QCheckBox::indicator:disabled {
+    border-color: #9A8C9E;
+    background: #C9C7C9;
+}
+
+/* --------------------------------------------------------------------------
+   Диалоги
+   -------------------------------------------------------------------------- */
+QFrame#DialogSurface {
+    background: $BG;
+    border: 1px solid $PURPLE;
+}
+
+QFrame#DialogHeader {
+    background: $PURPLE;
+    border: none;
+}
+
+QLabel#DialogTitle {
+    color: $LIGHT;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+QFrame#DialogFooter {
+    background: #B5B5B3;
+    border-top: 1px solid $BORDER;
+}
+
+QFrame#DialogBody {
+    background: $BG;
+    border: none;
+}
+
+/* --------------------------------------------------------------------------
+   Уведомления
+   -------------------------------------------------------------------------- */
+QFrame#Toast {
+    background: $INK;
+    border-left: 4px solid $GREEN;
+    border-top: 1px solid #3A3A3A;
+}
+
+QFrame#Toast[tone="error"] {
+    border-left: 4px solid $DANGER;
+}
+
+QLabel#ToastText {
+    color: #F1F1F0;
+    font-size: 13px;
+}
+
+/* --------------------------------------------------------------------------
+   Прочее
+   -------------------------------------------------------------------------- */
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QScrollArea > QWidget > QWidget {
+    background: transparent;
+}
+
+QStackedWidget {
+    background: $BG;
+}
+
+QFrame#LoginBrand {
+    background: $PURPLE;
+    border: none;
+}
+
+QLabel#LoginHeadline {
+    color: $LIGHT;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+QLabel#LoginLead {
+    color: #CBBFD0;
+    font-size: 14px;
+}
+
+QLabel#LoginStep {
+    color: #D9D9D9;
+    font-size: 13px;
+}
+
+QFrame#LoginCard {
+    background: $LIGHT;
+    border: 1px solid $BORDER;
+}
+
+QFrame#LoginSurface {
+    background: $BG;
+    border: 1px solid $PURPLE;
+}
+
+QLabel#LoginTitle {
+    font-size: 30px;
+    font-weight: 600;
+    color: $PURPLE;
+}
+
+QLabel#DemoHint {
+    color: #5B4A60;
+    font-size: 12px;
+}
+
+QLabel#LoginCaption {
+    color: #5B4A60;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QFrame#DemoPanel {
+    background: #C9C9C7;
+    border: 1px solid $BORDER;
+}
+
+QLabel#DemoRow {
+    color: $PURPLE;
+    font-size: 12px;
+}
+
+QFrame#EmptyChart {
+    background: $LIGHT;
+    border: 1px solid $BORDER;
+}
